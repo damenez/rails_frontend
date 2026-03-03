@@ -1,0 +1,7 @@
+
+<h1>Find Customer</h1>
+<%= form_tag('/customers/show', method: :get) do %>
+  <label>Customer ID:</label>
+  <%= text_field_tag :id %>
+  <%= submit_tag 'Search' %>
+<% end %>

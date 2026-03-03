@@ -1,0 +1,9 @@
+
+<h1>Customer Info</h1>
+<% if @customer %>
+  <p><strong>ID:</strong> <%= @customer["id"] %></p>
+  <p><strong>Name:</strong> <%= @customer["name"] %></p>
+  <p><strong>Email:</strong> <%= @customer["email"] %></p>
+<% else %>
+  <p><%= @error %></p>
+<% end %>
